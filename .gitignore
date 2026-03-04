@@ -1,0 +1,13 @@
+.DS_Store
+.idea/
+.vscode/
+*.swp
+*.swo
+.env
+.env.local
+.gemini/
+node_modules/
+__pycache__/
+venv/
+dist/
+build/

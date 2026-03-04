@@ -1,0 +1,131 @@
+.about-grid {
+    display: grid;
+    grid-template-columns: 1fr 1.2fr;
+    gap: 4rem;
+    align-items: center;
+}
+
+.about-text h2 {
+    font-size: 2.5rem;
+    margin-bottom: 2rem;
+}
+
+.about-text p {
+    margin-bottom: 1.5rem;
+    color: var(--color-text-secondary);
+    font-size: 1.1rem;
+}
+
+.facilities {
+    margin-top: 2.5rem;
+}
+
+.facilities h3 {
+    margin-bottom: 1rem;
+}
+
+.facilities ul {
+    list-style: none;
+}
+
+.facilities li {
+    position: relative;
+    padding-left: 1.5rem;
+    margin-bottom: 0.75rem;
+    color: var(--color-text-primary);
+    font-weight: 500;
+}
+
+.facilities li::before {
+    content: '✓';
+    position: absolute;
+    left: 0;
+    color: var(--color-gold);
+    font-weight: 700;
+}
+
+.about-image-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    grid-template-rows: repeat(2, 250px);
+    gap: 1.5rem;
+}
+
+.about-img-item {
+    background-color: var(--color-dark-blue);
+    border-radius: 12px;
+    background-size: cover;
+    background-position: center;
+}
+
+.about-img-item.large {
+    grid-row: span 2;
+    background-image: url('https://images.unsplash.com/photo-1544640808-32ca72ac7f67?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80');
+}
+
+.about-img-item.small {
+    background-image: url('https://images.unsplash.com/photo-1512820790803-83ca734da794?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80');
+}
+
+.info-cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+}
+
+.info-card {
+    background: white;
+    padding: 3rem;
+    border-radius: 12px;
+    text-align: center;
+    box-shadow: var(--shadow-sm);
+}
+
+.info-icon {
+    color: var(--color-gold);
+    margin-bottom: 1.5rem;
+    width: 48px;
+    height: 48px;
+}
+
+.info-card h3 {
+    margin-bottom: 1rem;
+}
+
+.info-card p {
+    color: var(--color-text-secondary);
+    margin-bottom: 0.25rem;
+}
+
+.map-section {
+    text-align: center;
+}
+
+.map-section h2 {
+    margin-bottom: 3rem;
+}
+
+.map-placeholder {
+    height: 450px;
+    background: #e2e8f0;
+    border-radius: 16px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    overflow: hidden;
+}
+
+.map-overlay {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1rem;
+    color: var(--color-text-secondary);
+}
+
+@media (max-width: 992px) {
+    .about-grid {
+        grid-template-columns: 1fr;
+    }
+}
